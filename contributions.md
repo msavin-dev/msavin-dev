@@ -2,20 +2,57 @@
 
 This page is generated from GitHub's public contribution data for [@savinmikhail](https://github.com/savinmikhail). Opened issues and pull requests are included even when they are not merged, matching GitHub's contribution model.
 
-## context-hub
+## PHP-CS-Fixer
 
-- [Issue context-hub/generator#288: Checking out project from a list is not convinient](https://github.com/context-hub/generator/issues/288) — closed · 2025-10-25
-- [Issue context-hub/generator#287: Ctx update command aint updating ctx](https://github.com/context-hub/generator/issues/287) — open · 2025-10-13
-- [Issue context-hub/generator#280: The unprocessable directories aint being listed](https://github.com/context-hub/generator/issues/280) — open · 2025-10-06
-- [Issue context-hub/generator#271: Project root placeholder in path](https://github.com/context-hub/generator/issues/271) — closed · 2025-10-04
-- [Issue context-hub/docs#14: \[Discussion\] Add a favicon to the site](https://github.com/context-hub/docs/issues/14) — closed · 2025-10-04
-- [8 commits to context-hub/generator](https://github.com/context-hub/generator) · 2025-10-04
-- [PR context-hub/generator#270: Multi-Client MCP Configuration Support](https://github.com/context-hub/generator/pull/270) — merged · 2025-10-04
-- [PR context-hub/generator#268: Add named arguments via dedicated rector rule](https://github.com/context-hub/generator/pull/268) — closed · 2025-10-03
-- [Issue context-hub/generator#266: \[Discussion\] Support codex's mcp config?](https://github.com/context-hub/generator/issues/266) — closed · 2025-10-03
+- [25 commits to PHP-CS-Fixer/PHP-CS-Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer) · 2026-12-24
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10144: fix: `TrailingCommaInMultilineFixer` - preserve trailing parameter doc comments](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10144) — merged · 2026-12-23
+- [Issue PHP-CS-Fixer/PHP-CS-Fixer#10143: PHP 8.6: `trailing_comma_in_multiline` detaches the last parameter’s doc comment](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues/10143) — closed · 2026-12-23
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10134: fix: keep imported PHPDoc aliases out of native types after a form feed](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10134) — merged · 2026-12-23
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10127: fix: `Runner` - fail when an active worker exits with code zero](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10127) — merged · 2026-12-22
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10126: fix: `WorkerCommand` - report connection failures to the parallel runner](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10126) — merged · 2026-12-22
+- [Issue PHP-CS-Fixer/PHP-CS-Fixer#10125: Parallel runner can report success when workers exit with code 0 before completing their work](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues/10125) — closed · 2026-12-22
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10124: fix: `PhpUnitNoExpectationAnnotationFixer` - handle trailing form feeds in exception annotations](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10124) — merged · 2026-12-22
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10123: fix: `NativeConstantInvocationFixer` - reject empty names in include and exclude](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10123) — merged · 2026-12-22
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10122: fix: `RegularCallableCallFixer` - skip escaped or malformed string callbacks](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10122) — merged · 2026-12-22
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10121: fix: preserve form feeds when trimming source text and paths on PHP 8.6](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10121) — open · 2026-12-22
+- [Issue PHP-CS-Fixer/PHP-CS-Fixer#10120: PHP 8.6: trimming form feeds can break code after imports and change CLI paths](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues/10120) — open · 2026-12-22
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10119: fix: preserve named arguments in PHPUnit assertion rewrites](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10119) — merged · 2026-12-22
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10118: fix: preserve named arguments in pow, dirname and stripos rewrites](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10118) — merged · 2026-12-22
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10117: fix: `MbStrFunctionsFixer` - preserve substr_count calls with an offset or length](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10117) — merged · 2026-12-22
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10116: test: reproduce named argument regressions across six fixers](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10116) — closed · 2026-12-21
+- [Issue PHP-CS-Fixer/PHP-CS-Fixer#10115: Named arguments can break when fixers remove calls, change signatures or reorder arguments](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues/10115) — closed · 2026-12-21
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10114: fix: handle trailing commas in single-argument `strlen` and `array_push` calls](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10114) — merged · 2026-12-21
+- [Issue PHP-CS-Fixer/PHP-CS-Fixer#10113: `string_length_to_empty` and `array_push` produce invalid PHP for single arguments with a trailing comma](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues/10113) — closed · 2026-12-21
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10112: fix: `StrictParamFixer` - defer encoding detection in partial mb_detect_encoding calls](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10112) — merged · 2026-12-21
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10111: fix: `NewWithParenthesesFixer` - preserve constructor parentheses before calls and dereferencing](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10111) — merged · 2026-12-21
+- [Issue PHP-CS-Fixer/PHP-CS-Fixer#10110: `new_with_parentheses` removes required constructor parentheses before calls, `::` and array access](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues/10110) — closed · 2026-12-21
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10109: fix: share placeholder detection and preserve named arguments in cast and length checks](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10109) — merged · 2026-12-21
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10108: fix: preserve PHP 8.6 partial applications in PHPUnit expectations and assertions](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10108) — merged · 2026-12-21
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10107: fix: `ImplodeCallFixer` - preserve partial application parameter names](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10107) — merged · 2026-12-21
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10106: fix: `IsNullFixer` - preserve calls with a variadic placeholder](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10106) — merged · 2026-12-21
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10105: fix: `RegularCallableCallFixer` - preserve partially applied callbacks](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10105) — merged · 2026-12-21
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10104: fix: `ArrayPushFixer` - preserve partial applications](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10104) — merged · 2026-12-21
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10103: refactor: `ArgumentsAnalyzer` - share PHP 8.6 partial application detection](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10103) — merged · 2026-12-21
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10102: fix: Tokenizer - distinguish PHP 8.6 variadic placeholders from argument unpacking](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10102) — merged · 2026-12-21
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10101: test: reproduce PHP 8.6 partial application regressions](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10101) — closed · 2026-12-21
+- [Issue PHP-CS-Fixer/PHP-CS-Fixer#10100: PHP 8.6: partial application placeholders can produce invalid PHP or change closure signatures](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues/10100) — closed · 2026-12-21
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10090: fix: `PhpdocOrderByValueFixer` - sort methods and properties by their declared names](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10090) — merged · 2026-12-18
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#10089: fix: `PhpdocOrderFixer` - avoid duplicating annotations containing glob patterns](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10089) — merged · 2026-12-18
+- [Issue PHP-CS-Fixer/PHP-CS-Fixer#10088: `phpdoc_order_by_value` sorts methods and properties by references in their descriptions](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues/10088) — closed · 2026-12-18
+- [Issue PHP-CS-Fixer/PHP-CS-Fixer#10087: `phpdoc_order` duplicates annotations containing a glob such as `src/**`](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues/10087) — closed · 2026-12-18
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#9778: fix: normalize multiline DocBlock boundaries](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/9778) — merged · 2026-08-12
+- [Issue PHP-CS-Fixer/PHP-CS-Fixer#9777: phpdoc_line_span does not normalize multiline DocBlock boundaries](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues/9777) — closed · 2026-08-12
+- [PR PHP-CS-Fixer/PHP-CS-Fixer#9776: fix: handle DocBlock boundaries when ordering annotations](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/9776) — merged · 2026-08-12
+- [Issue PHP-CS-Fixer/PHP-CS-Fixer#9775: Annotation ordering mishandles DocBlock boundary lines](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues/9775) — closed · 2026-08-12
 
 ## symfony
 
+- [Issue symfony/recipes#1643: \[Messenger\] Should the commented AMQP DSN example include explicit timeouts?](https://github.com/symfony/recipes/issues/1643) — open · 2026-12-24
+- [PR symfony/symfony#70166: \[Messenger\] Document AMQP RPC and publisher confirmation timeouts in Connection::fromDsn()](https://github.com/symfony/symfony/pull/70166) — merged · 2026-12-24
+- [PR symfony/symfony#70165: \[Messenger\] Reject negative AMQP confirmation timeouts before publishing](https://github.com/symfony/symfony/pull/70165) — merged · 2026-12-24
+- [Issue symfony/symfony#70164: \[Messenger\] A negative AMQP confirm_timeout throws after the message has been published](https://github.com/symfony/symfony/issues/70164) — closed · 2026-12-24
+- [PR symfony/symfony-docs#23759: \[Messenger\] Clarify AMQP timeout defaults and zero values](https://github.com/symfony/symfony-docs/pull/23759) — open · 2026-12-24
+- [2 commits to symfony/symfony](https://github.com/symfony/symfony) · 2026-12-24
 - [PR symfony/symfony-docs#23601: \[Messenger\] Explain the AMQP sasl_method option](https://github.com/symfony/symfony-docs/pull/23601) — merged · 2026-12-10
 - [PR symfony/symfony-docs#23600: \[Messenger\] Document user as an alias for the AMQP login option](https://github.com/symfony/symfony-docs/pull/23600) — merged · 2026-12-10
 - [PR symfony/symfony-docs#23599: \[Messenger\] Document the AMQP rpc_timeout option](https://github.com/symfony/symfony-docs/pull/23599) — merged · 2026-12-10
@@ -28,22 +65,22 @@ This page is generated from GitHub's public contribution data for [@savinmikhail
 - [Issue symfony/maker-bundle#1694: Unused files in distribution not ignored for export in gitignore](https://github.com/symfony/maker-bundle/issues/1694) — closed · 2025-04-26
 - [Issue symfony/maker-bundle#1693: Link to the documentation from README returns 404 error](https://github.com/symfony/maker-bundle/issues/1693) — closed · 2025-04-26
 
+## context-hub
+
+- [Issue context-hub/generator#288: Checking out project from a list is not convinient](https://github.com/context-hub/generator/issues/288) — closed · 2025-10-25
+- [Issue context-hub/generator#287: Ctx update command aint updating ctx](https://github.com/context-hub/generator/issues/287) — open · 2025-10-13
+- [Issue context-hub/generator#280: The unprocessable directories aint being listed](https://github.com/context-hub/generator/issues/280) — open · 2025-10-06
+- [Issue context-hub/generator#271: Project root placeholder in path](https://github.com/context-hub/generator/issues/271) — closed · 2025-10-04
+- [Issue context-hub/docs#14: \[Discussion\] Add a favicon to the site](https://github.com/context-hub/docs/issues/14) — closed · 2025-10-04
+- [8 commits to context-hub/generator](https://github.com/context-hub/generator) · 2025-10-04
+- [PR context-hub/generator#270: Multi-Client MCP Configuration Support](https://github.com/context-hub/generator/pull/270) — merged · 2025-10-04
+- [PR context-hub/generator#268: Add named arguments via dedicated rector rule](https://github.com/context-hub/generator/pull/268) — closed · 2025-10-03
+- [Issue context-hub/generator#266: \[Discussion\] Support codex's mcp config?](https://github.com/context-hub/generator/issues/266) — closed · 2025-10-03
+
 ## msavin-mentoring
 
 - [11 commits to msavin-mentoring/resume-workbench-guide](https://github.com/msavin-mentoring/resume-workbench-guide) · 2026-11-03
 - [2 commits to msavin-mentoring/.github](https://github.com/msavin-mentoring/.github) · 2026-01-25
-
-## PHP-CS-Fixer
-
-- [4 commits to PHP-CS-Fixer/PHP-CS-Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer) · 2026-12-21
-- [PR PHP-CS-Fixer/PHP-CS-Fixer#10090: fix: `PhpdocOrderByValueFixer` - sort methods and properties by their declared names](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10090) — merged · 2026-12-18
-- [PR PHP-CS-Fixer/PHP-CS-Fixer#10089: fix: `PhpdocOrderFixer` - avoid duplicating annotations containing glob patterns](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/10089) — merged · 2026-12-18
-- [Issue PHP-CS-Fixer/PHP-CS-Fixer#10088: `phpdoc_order_by_value` sorts methods and properties by references in their descriptions](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues/10088) — closed · 2026-12-18
-- [Issue PHP-CS-Fixer/PHP-CS-Fixer#10087: `phpdoc_order` duplicates annotations containing a glob such as `src/**`](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues/10087) — closed · 2026-12-18
-- [PR PHP-CS-Fixer/PHP-CS-Fixer#9778: fix: normalize multiline DocBlock boundaries](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/9778) — merged · 2026-08-12
-- [Issue PHP-CS-Fixer/PHP-CS-Fixer#9777: phpdoc_line_span does not normalize multiline DocBlock boundaries](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues/9777) — closed · 2026-08-12
-- [PR PHP-CS-Fixer/PHP-CS-Fixer#9776: fix: handle DocBlock boundaries when ordering annotations](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pull/9776) — merged · 2026-08-12
-- [Issue PHP-CS-Fixer/PHP-CS-Fixer#9775: Annotation ordering mishandles DocBlock boundary lines](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/issues/9775) — closed · 2026-08-12
 
 ## doctrine
 
