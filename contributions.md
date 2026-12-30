@@ -1,6 +1,6 @@
 # Public organization contributions
 
-This page is generated from GitHub's public contribution data for [@savinmikhail](https://github.com/savinmikhail). Opened issues and pull requests are included even when they are not merged, matching GitHub's contribution model.
+This page is generated from GitHub's public contribution data for [@msavin-dev](https://github.com/msavin-dev). Opened issues and pull requests are included even when they are not merged, matching GitHub's contribution model.
 
 ## PHP-CS-Fixer
 

@@ -2,7 +2,7 @@ import { mkdir, readFile, readdir, unlink, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import process from 'node:process';
 
-const username = process.env.GITHUB_USER ?? 'savinmikhail';
+const username = process.env.GITHUB_USER ?? 'msavin-dev';
 const token = process.env.GITHUB_TOKEN ?? process.env.GH_TOKEN;
 const apiUrl = process.env.GITHUB_API_URL ?? 'https://api.github.com';
 const repositoryRoot = process.cwd();
